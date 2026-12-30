@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="184" viewBox="0 0 1000 184" role="img" aria-labelledby="title desc">
+<title id="title">Three research interests</title><desc id="desc">Computational biology, robot learning and computational astrophysics.</desc>
+<g font-family="Inter,Segoe UI,Arial,sans-serif">
+ <g transform="translate(1 1)"><rect width="318" height="181" rx="15" fill="#101E29" stroke="#335D65" stroke-width="2"/><path d="M17 2H301" stroke="#68DCC2" stroke-width="2.8" stroke-linecap="round"/>
+ <g transform="translate(22 22)" fill="none" stroke="#68DCC2" stroke-width="2.2" stroke-linecap="round"><path d="M0 0C38 14 0 26 38 40M38 0C0 14 38 26 0 40"/><path d="M4 3H34M6 12H32M6 28H32M4 37H34" stroke-opacity=".55"/></g>
+ <text x="296" y="32" fill="#77D9C7" font-size="12" letter-spacing="1.8" text-anchor="end">01 / BIO</text>
+ <text x="22" y="91" fill="#E8F3F1" font-size="23" font-weight="700">AI for science</text>
+ <text x="22" y="119" fill="#AABFCB" font-size="15">Genomic ML · Interpretability</text>
+ <text x="22" y="146" fill="#68DCC2" font-size="13">Research in progress</text></g>
+ <g transform="translate(341 1)"><rect width="318" height="181" rx="15" fill="#101E29" stroke="#3D5876" stroke-width="2"/><path d="M17 2H301" stroke="#85B5F1" stroke-width="2.8" stroke-linecap="round"/>
+ <g transform="translate(23 20)" stroke="#85B5F1" fill="none" stroke-width="2.2" stroke-linecap="round"><rect x="7" y="7" width="34" height="29" rx="5"/><path d="M24 7V0M4 16H0V30H4M44 16H48V30H44M13 36V44M35 36V44"/><circle cx="17" cy="20" r="2.2" fill="#85B5F1"/><circle cx="31" cy="20" r="2.2" fill="#85B5F1"/><path d="M18 29H30"/></g>
+ <text x="296" y="32" fill="#85B5F1" font-size="12" letter-spacing="1.8" text-anchor="end">02 / RL</text>
+ <text x="22" y="91" fill="#E8F3F1" font-size="23" font-weight="700">Robot learning</text>
+ <text x="22" y="119" fill="#AABFCB" font-size="15">RL · Robustness · Sim-to-real</text>
+ <text x="22" y="146" fill="#85B5F1" font-size="13">Building &amp; testing</text></g>
+ <g transform="translate(681 1)"><rect width="318" height="181" rx="15" fill="#101E29" stroke="#73603C" stroke-width="2"/><path d="M17 2H301" stroke="#E9C46A" stroke-width="2.8" stroke-linecap="round"/>
+ <g transform="translate(46 42)" fill="none" stroke="#E9C46A" stroke-width="1.8"><circle r="7" fill="#E9C46A" fill-opacity=".24"/><ellipse rx="25" ry="10" transform="rotate(-28)"/><ellipse rx="24" ry="10" transform="rotate(38)" opacity=".47"/><circle cx="18" cy="-13" r="3" fill="#E9C46A"/></g>
+ <text x="296" y="32" fill="#E9C46A" font-size="12" letter-spacing="1.8" text-anchor="end">03 / ASTRO</text>
+ <text x="22" y="91" fill="#E8F3F1" font-size="23" font-weight="700">Astrophysics</text>
+ <text x="22" y="119" fill="#AABFCB" font-size="15">Scientific data · Inference</text>
+ <text x="22" y="146" fill="#E9C46A" font-size="13">Learning foundations</text></g>
+</g></svg>
