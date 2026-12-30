@@ -6,7 +6,6 @@ I'm interested in the intersection of computer science and the natural sciences.
 
 - 🧬 Working on genomic sequence models and their interpretability.
 - 🤖 Experimenting with reinforcement learning and sim-to-real transfer.
-- 🔭 Currently learning linear algebra and computational astrophysics.
 - 💻 Most of my projects are written in Python.
 
 ### Languages & tools
