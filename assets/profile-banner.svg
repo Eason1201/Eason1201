@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-labelledby="title desc">
+<title id="title">Yilong Lee — AI for Science and Intelligent Systems</title>
+<desc id="desc">A midnight-blue research portfolio banner with teal and gold orbital lines and a DNA-inspired helix.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0A1220"/><stop offset="1" stop-color="#102A39"/></linearGradient>
+ <linearGradient id="accent" x2="1"><stop stop-color="#61D9C1"/><stop offset="1" stop-color="#E9C46A"/></linearGradient>
+ <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#91A7B7" stroke-opacity=".075"/></pattern>
+ <radialGradient id="halo"><stop stop-color="#2B9F95" stop-opacity=".24"/><stop offset="1" stop-color="#2B9F95" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="1" y="1" width="998" height="298" rx="22" fill="url(#bg)" stroke="#314B5D" stroke-width="2"/>
+<rect x="2" y="2" width="996" height="296" rx="21" fill="url(#grid)"/>
+<ellipse cx="795" cy="143" rx="200" ry="145" fill="url(#halo)"/>
+<g font-family="Inter,Segoe UI,Arial,sans-serif">
+ <text x="48" y="48" fill="#70DDC4" font-size="13" letter-spacing="3.4" font-weight="600">AI / COMPUTATIONAL SCIENCE</text>
+ <text x="46" y="114" fill="#F0F6FC" font-size="58" font-weight="700" letter-spacing="-1.4">Yilong Lee</text>
+ <path d="M49 135H422" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>
+ <text x="48" y="169" fill="#D3E3EC" font-size="23" font-weight="500">AI for science &amp; intelligent systems</text>
+ <text x="48" y="199" fill="#9EB3C2" font-size="15">Curiosity-driven research · Machine learning · Experiments</text>
+ <g font-size="13" font-weight="600">
+  <rect x="48" y="235" width="143" height="30" rx="15" fill="#123B3D" stroke="#357D78"/>
+  <text x="119.5" y="254" fill="#A8F6DE" text-anchor="middle">COMPUTATIONAL BIO</text>
+  <rect x="202" y="235" width="126" height="30" rx="15" fill="#1A344C" stroke="#4C7398"/>
+  <text x="265" y="254" fill="#C1D9F2" text-anchor="middle">ROBOT LEARNING</text>
+  <rect x="339" y="235" width="137" height="30" rx="15" fill="#3A3527" stroke="#8A713D"/>
+  <text x="407.5" y="254" fill="#F9DFA1" text-anchor="middle">ASTROPHYSICS</text>
+ </g>
+ <text x="953" y="265" fill="#8BB1BE" text-anchor="end" font-size="11" letter-spacing="1">RESEARCH PORTFOLIO / 01</text>
+</g>
+<g transform="translate(770 144)" fill="none">
+ <circle r="100" stroke="#50BFB3" stroke-opacity=".22" stroke-dasharray="3 8"/>
+ <circle r="78" stroke="#597B91" stroke-opacity=".34"/>
+ <ellipse rx="142" ry="50" transform="rotate(-28)" stroke="#61D9C1" stroke-opacity=".63" stroke-width="1.6"/>
+ <ellipse rx="140" ry="44" transform="rotate(32)" stroke="#7CA3D1" stroke-opacity=".56" stroke-width="1.5"/>
+ <ellipse rx="128" ry="37" transform="rotate(86)" stroke="#E9C46A" stroke-opacity=".38"/>
+ <path d="M-38 -74C-108-27 104 24 38 74M38 -74C108-27-104 24-38 74" stroke="#80E5D0" stroke-width="3.4" stroke-linecap="round"/>
+ <path d="M-39-73H39M-56-51H56M-37-28H37M-17-5H17M-28 17H28M-51 40H51M-43 64H43" stroke="#78AABD" stroke-opacity=".65" stroke-width="1.7"/>
+ <circle cx="-112" cy="52" r="5.5" fill="#E9C46A"/><circle cx="118" cy="-57" r="5" fill="#76DCC7"/>
+ <circle cx="86" cy="72" r="4" fill="#A3C7F2"/><circle cx="-28" cy="-98" r="3.5" fill="#A3C7F2"/>
+ <circle cx="0" cy="0" r="4" fill="#F0F6FC"/>
+</g>
+<g fill="#CCDFEA" opacity=".72"><circle cx="591" cy="47" r="2"/><circle cx="623" cy="234" r="2.3"/><circle cx="903" cy="42" r="2.2"/><circle cx="956" cy="110" r="1.5"/><circle cx="908" cy="205" r="1.5"/><circle cx="665" cy="64" r="1.4"/><circle cx="935" cy="82" r="1.1"/></g>
+</svg>
